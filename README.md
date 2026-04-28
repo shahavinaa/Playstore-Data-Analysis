@@ -27,7 +27,7 @@ The goal of this project is to perform data analysis and extract meaningful insi
 
 * Format: CSV files
 
-* Key Features (Columns)
+## Key Features (Columns)
 
 * App – Name of the application
 
